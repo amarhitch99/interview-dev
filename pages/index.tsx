@@ -35,7 +35,7 @@ export default function Home() {
               Start Free Interview (3 Included)
             </button>
             <button
-              onClick={() => document.getElementById('pricing').scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })}
               className="px-8 py-4 border-2 border-white text-white hover:bg-white hover:text-slate-900 rounded-lg font-semibold text-lg transition"
             >
               View Pricing
